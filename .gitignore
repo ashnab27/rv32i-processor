@@ -1,0 +1,7 @@
+work/
+transcript
+*.wlf
+*.vvp
+*.mpf.bak
+*.vcd
+.DS_Store
