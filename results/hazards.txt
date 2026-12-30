@@ -1,0 +1,13 @@
+WARNING: ./Instruction_Memory.v:8: $readmemh(RV32I_Full_Test.txt): Not enough words in the file for the requested range [0:1023].
+VCD info: dumpfile results/pipeline.vcd opened for output.
+Cycle 9  load-use stall at EX PC 24
+Cycle 17  branch PC 52  predicted=0 actual=1
+Cycle 21  branch PC 52  predicted=1 actual=1
+Cycle 23  branch PC 52  predicted=1 actual=1
+Cycle 25  branch PC 52  predicted=1 actual=0
+Cycle 35  load-use stall at EX PC 80
+Cycle 38  load-use stall at EX PC 88
+Cycle 40  branch PC 92  predicted=0 actual=1
+Cycles=45 retired=28 stalls=3 branches=5 hits=2 redirects=5
+PIPELINE TEST PASSED
+tests/Pipeline_TB.v:125: $finish called at 460000 (1ps)
