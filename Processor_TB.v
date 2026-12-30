@@ -1,3 +1,4 @@
+`timescale 1ns/1ps
 module tb_processor;
 
 reg clk;
@@ -8,7 +9,11 @@ wire [31:0] inst;
 wire [31:0] alu_result;
 wire [31:0] wb;
 
+`ifdef PIPELINE
+pipeline_processor DUT(clk, reset, pc, inst, alu_result, wb);
+`else
 processor_top DUT(clk, reset, pc, inst, alu_result, wb);
+`endif
 
 always #5 clk = ~clk;
 

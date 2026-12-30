@@ -5,3 +5,6 @@ transcript
 *.mpf.bak
 *.vcd
 .DS_Store
+
+bonus_work/
+!results/pipeline.vcd
